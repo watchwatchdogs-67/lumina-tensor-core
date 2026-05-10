@@ -1,0 +1,12 @@
+[package]
+name = "metal_compute"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "metal_compute"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.21.2", features = ["extension-module"] }
+metal = "0.28.0"
